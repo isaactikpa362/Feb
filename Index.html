@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="calculator" role="application" aria-label="Simple calculator">
+    <div class="display" id="display" aria-live="polite">0</div>
+
+    <div class="keys" id="keys">
+      <!-- row 1 -->
+      <button class="key function" data-action="clear" aria-label="clear">C</button>
+      <button class="key function" data-action="delete" aria-label="delete">⌫</button>
+      <button class="key operator" data-value="%" aria-label="percent">%</button>
+      <button class="key operator" data-value="÷" aria-label="divide">÷</button>
+
+      <!-- row 2 -->
+      <button class="key" data-value="7" aria-label="7">7</button>
+      <button class="key" data-value="8" aria-label="8">8</button>
+      <button class="key" data-value="9" aria-label="9">9</button>
+      <button class="key operator" data-value="×" aria-label="multiply">×</button>
+
+      <!-- row 3 -->
+      <button class="key" data-value="4" aria-label="4">4</button>
+      <button class="key" data-value="5" aria-label="5">5</button>
+      <button class="key" data-value="6" aria-label="6">6</button>
+      <button class="key operator" data-value="-" aria-label="subtract">−</button>
+
+      <!-- row 4 -->
+      <button class="key" data-value="1" aria-label="1">1</button>
+      <button class="key" data-value="2" aria-label="2">2</button>
+      <button class="key" data-value="3" aria-label="3">3</button>
+      <button class="key operator" data-value="+" aria-label="add">+</button>
+
+      <!-- row 5 -->
+      <button class="key" data-value="0" aria-label="0">0</button>
+      <button class="key" data-value="." aria-label="decimal">.</button>
+      <button class="key function equals" data-action="equals" aria-label="equals">=</button>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
